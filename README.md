@@ -368,6 +368,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [agent-safety-preflight](./plugins/agent-safety-preflight)
 
 ### MCP Servers
+- [PyKevlar](https://github.com/pykevlar/pykevlar) — Python binary compiler & reverse-engineering exposure auditor MCP server. Scans repos in 50ms for `pyinstxtractor`/`PyLingual` & prompt leaks (`audit_python_exposure`) and compiles standalone ChaCha20-armored Mach-O/ELF binaries (`bundle_python_free`, `build_protected_release`). Install: `pip install pykevlar && claude mcp add pykevlar -- pykevlar-mcp`; official registry `io.github.pykevlar/pykevlar`.
 - [AccInt](https://github.com/maxbaluev/accreted-intelligence) — Local-first Work Model MCP server and Claude Code/Codex/OpenCode plugin. Tools: `acc_retrieve`, `acc_act`; official registry `io.github.maxbaluev/accint`.
 - [lazymac/mcp](https://github.com/lazymac2x/lazymac-mcp) — Unified MCP server exposing 42+ developer tools (qr, ip-geo, ai-cost, llm-router, k-privacy, korean-nlp) backed by Cloudflare Workers. `npx -y @lazymac/mcp`
 - [lazymac/k-mcp](https://github.com/lazymac2x/lazymac-k-mcp) — Korean wedge MCP — PIPA compliance, KRW + BOK rates, 사업자등록번호 lookup, address geocoding, NLP. `npx -y @lazymac/k-mcp`
